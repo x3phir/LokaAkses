@@ -55,3 +55,7 @@ Migrasi database berada di `supabase/migrations/`. Skrip operasional dan ingest 
 ## Deployment
 
 Aplikasi berjalan di Vercel. Variabel runtime disetel di Project Settings → Environment Variables. Perubahan variabel berlaku setelah deployment baru.
+
+## Dokumentasi beginner
+
+Panduan penggunaan dari sisi pengunjung, relawan, dan koordinator tersedia di [docs/DOKUMENTASI-BEGINNER.md](docs/DOKUMENTASI-BEGINNER.md).
