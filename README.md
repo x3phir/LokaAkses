@@ -59,3 +59,5 @@ Aplikasi berjalan di Vercel. Variabel runtime disetel di Project Settings → En
 ## Dokumentasi beginner
 
 Panduan penggunaan dari sisi pengunjung, relawan, dan koordinator tersedia di [docs/DOKUMENTASI-BEGINNER.md](docs/DOKUMENTASI-BEGINNER.md).
+
+Laporan audit dependensi tersedia di [docs/DEPENDENCY-AUDIT.md](docs/DEPENDENCY-AUDIT.md).

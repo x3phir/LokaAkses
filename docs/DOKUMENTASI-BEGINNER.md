@@ -56,23 +56,18 @@ Buka `http://localhost:3000` di browser.
 
 Jika pengguna mencoba membuka halaman yang bukan milik rolenya, aplikasi akan mengarahkan ke halaman akses ditolak. Login berhasil tidak otomatis memberikan seluruh hak akses; hak akses tetap mengikuti role akun.
 
-## 4. Kredensial testing
+## 4. Akun testing
 
-Kredensial berikut disediakan untuk pengujian lokal/demo:
+Gunakan akun testing yang dibagikan secara privat oleh pemilik project atau koordinator. Password tidak dicantumkan di repository agar tidak masuk ke source code dan riwayat Git.
 
-| Peran | Email | Password |
-|---|---|---|
-| Koordinator | `koordinator@instansi.id` | `[REMOVED]` |
-| Relawan | `relawan@instansi.id` | `[REMOVED]` |
-
-Kredensial ini hanya untuk testing. Untuk deployment publik, ganti password dan jangan menaruh kredensial produksi di dokumentasi atau source code.
-
-Jika akun belum tersedia di Supabase, gunakan script provisioning setelah `.env.local` terisi:
+Jika akun belum tersedia di Supabase, gunakan script provisioning setelah `.env.local` terisi. Masukkan password melalui terminal atau environment variable lokal, bukan ke file yang di-commit:
 
 ```bash
-npm run seed:admin -- --email koordinator@instansi.id --name "Koordinator Posko" --password "[REMOVED]"
-npm run seed:responder -- --email relawan@instansi.id --name "Relawan Lapangan" --password "[REMOVED]"
+npm run seed:admin -- --email <email-koordinator> --name "Koordinator Posko" --password "<password-lokal>"
+npm run seed:responder -- --email <email-relawan> --name "Relawan Lapangan" --password "<password-lokal>"
 ```
+
+Password yang pernah dibagikan di versi repository sebelumnya harus dianggap sudah tidak aman dan diganti sebelum deployment atau pengumpulan final.
 
 ## 5. Panduan untuk pengunjung
 
