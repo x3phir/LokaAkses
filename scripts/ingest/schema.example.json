@@ -1,0 +1,62 @@
+{
+  "_comment": "TEMPLATE SKEMA INGESTION — bukan data operasional Bandung Raya. Ganti dengan dataset resmi/berlisensi sebelum menjalankan tanpa --dry-run.",
+  "study_area": {
+    "code": "bandung-raya",
+    "name": "Bandung Raya",
+    "boundary": null
+  },
+  "dataset_source": "Contoh Template (ganti dengan sumber resmi OSM/BPS/BIG)",
+  "dataset_license": "ODbL / CC-BY (ganti sesuai lisensi dataset asli)",
+  "regions": [
+    { "code": "3273", "name": "Kota Bandung", "boundary": null },
+    { "code": "3204", "name": "Kabupaten Bandung", "boundary": null },
+    { "code": "3217", "name": "Kabupaten Bandung Barat", "boundary": null }
+  ],
+  "roads": [
+    {
+      "region_code": "3273",
+      "name": "Contoh Ruas Penghubung A",
+      "highway_type": "primary",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.6191, -6.9175],
+          [107.6191, -6.8850]
+        ]
+      }
+    },
+    {
+      "region_code": "3217",
+      "name": "Contoh Ruas Penghubung B",
+      "highway_type": "secondary",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [107.6191, -6.8850],
+          [107.6180, -6.8167]
+        ]
+      }
+    }
+  ],
+  "villages": [
+    {
+      "id": 1,
+      "region_code": "3217",
+      "name": "Contoh Desa Template",
+      "admin_code": "3217000001",
+      "population_est": 4200,
+      "latitude": -6.8170,
+      "longitude": 107.6182
+    }
+  ],
+  "facilities": [
+    {
+      "region_code": "3273",
+      "name": "Contoh Fasilitas Template",
+      "type": "HOSPITAL",
+      "latitude": -6.9172,
+      "longitude": 107.6190,
+      "is_active": true
+    }
+  ]
+}

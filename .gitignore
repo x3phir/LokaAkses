@@ -1,0 +1,22 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+!.env.example
+.agents/
+.vercel/
+tmp/
+output/
+.magma-cache.json
+.inspections-cache.json
+.observations-cache.json
+.bundui-source/
+ui-kit/.build/
+data/*.json
+
+# Local demo recordings and generated reference media (not used by the app).
+/clip-agent.zip
+/landing-page-reference.png
+/pagecast-demo-dampak-prioritas.mp4
+/*.mp3

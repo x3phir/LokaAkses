@@ -1,0 +1,125 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "theme": {
+    "name": "MingaBridge shadcn/ui Dark",
+    "baseColor": "zinc",
+    "mode": "dark",
+    "version": "2.0.0"
+  },
+  "shadcn": {
+    "dark": {
+      "background": "#09090b",
+      "foreground": "#fafafa",
+      "card": "#09090b",
+      "card-elevated": "#0f0f12",
+      "card-foreground": "#fafafa",
+      "popover": "#09090b",
+      "popover-foreground": "#fafafa",
+      "primary": "#fafafa",
+      "primary-foreground": "#18181b",
+      "primary-hover": "#e4e4e7",
+      "primary-active": "#d4d4d8",
+      "secondary": "#27272a",
+      "secondary-foreground": "#fafafa",
+      "secondary-hover": "#3f3f46",
+      "muted": "#18181b",
+      "muted-surface": "#27272a",
+      "muted-foreground": "#a1a1aa",
+      "accent": "#27272a",
+      "accent-foreground": "#fafafa",
+      "destructive": "#dc2626",
+      "destructive-hover": "#b91c1c",
+      "destructive-foreground": "#fafafa",
+      "border": "#27272a",
+      "border-strong": "#3f3f46",
+      "input": "#27272a",
+      "ring": "#d4d4d8"
+    },
+    "sidebar": {
+      "sidebar": "#0b0b0e",
+      "sidebar-foreground": "#a1a1aa",
+      "sidebar-primary": "#fafafa",
+      "sidebar-accent": "#1c1c21",
+      "sidebar-accent-foreground": "#fafafa",
+      "sidebar-border": "#27272a"
+    },
+    "status": {
+      "success": "#34d399",
+      "success-bg": "rgba(16, 185, 129, 0.12)",
+      "success-border": "rgba(16, 185, 129, 0.28)",
+      "warning": "#fbbf24",
+      "warning-bg": "rgba(245, 158, 11, 0.12)",
+      "warning-border": "rgba(245, 158, 11, 0.28)",
+      "info": "#60a5fa",
+      "info-bg": "rgba(59, 130, 246, 0.12)",
+      "info-border": "rgba(59, 130, 246, 0.28)",
+      "error": "#f87171",
+      "error-bg": "rgba(239, 68, 68, 0.12)",
+      "error-border": "rgba(239, 68, 68, 0.30)"
+    },
+    "chart": {
+      "chart-1": "#3b82f6",
+      "chart-2": "#10b981",
+      "chart-3": "#f59e0b",
+      "chart-4": "#a855f7",
+      "chart-5": "#ec4899"
+    }
+  },
+  "typography": {
+    "font": {
+      "sans": "\"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+      "mono": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    },
+    "size": {
+      "display": "clamp(34px, 4.4vw, 56px)",
+      "h1": "30px",
+      "h2": "22px",
+      "h3": "16px",
+      "body": "14px",
+      "label": "13px",
+      "caption": "12px"
+    },
+    "leading": {
+      "tight": "1.08",
+      "heading": "1.25",
+      "body": "1.6"
+    },
+    "tracking": {
+      "display": "-0.04em",
+      "heading": "-0.025em",
+      "caption": "0.06em"
+    }
+  },
+  "radius": {
+    "base": "0.5rem",
+    "sm": "calc(var(--radius) - 4px)",
+    "md": "calc(var(--radius) - 2px)",
+    "lg": "var(--radius)",
+    "xl": "calc(var(--radius) + 4px)",
+    "full": "9999px"
+  },
+  "spacing": {
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "20px",
+    "6": "24px",
+    "8": "32px",
+    "12": "48px",
+    "16": "64px"
+  },
+  "controls": {
+    "sm": "32px",
+    "default": "36px",
+    "lg": "40px",
+    "icon": "36px"
+  },
+  "layout": {
+    "rail": "244px",
+    "content": "1180px",
+    "form": "440px",
+    "tablet": "1024px",
+    "mobile": "768px"
+  }
+}

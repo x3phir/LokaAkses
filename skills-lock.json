@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "uistacks": {
+      "source": "uistacks.dev",
+      "sourceType": "well-known",
+      "computedHash": "44300985e020c121293cd3436f96129715e1b580bbd2a76a4d8270a79977285d"
+    }
+  }
+}

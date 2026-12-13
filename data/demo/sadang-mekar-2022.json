@@ -1,0 +1,37 @@
+{
+  "scenario_id": "sadang-mekar-landslide-2022-12-06",
+  "scenario_label": "MODE DEMONSTRASI — KEJADIAN HISTORIS",
+  "event_date": "2022-12-06T20:00:00+07:00",
+  "event_type": "landslide",
+  "location": {
+    "village": "Sadang Mekar",
+    "district": "Cisarua",
+    "regency": "Bandung Barat",
+    "hamlet": "Kampung Sukamantri"
+  },
+  "road_impact": {
+    "condition": "road_closed",
+    "vehicle_scope": "four_wheel",
+    "description": "Material longsor menutup jalan kabupaten penghubung dua desa; kendaraan tidak dapat melintas dan diarahkan ke jalur alternatif.",
+    "cause": "not_required_for_lokaakses"
+  },
+  "provenance": {
+    "source_title": "Tebing 8 Meter Longsor, Jalan Penghubung 2 Desa Lumpuh di Cisarua KBB",
+    "source_url": "https://jabar.inews.id/amp/berita/tebing-8-meter-longsor-jalan-penghubung-2-desa-lumpuh-di-cisarua-kbb/1",
+    "source_publisher": "iNews Jawa Barat",
+    "source_date": "2022-12-07",
+    "source_note": "Berita mengutip BPBD Kabupaten Bandung Barat dan menyatakan jalan penghubung dua desa tidak dapat dilalui kendaraan."
+  },
+  "magma_snapshot": {
+    "required": true,
+    "status": "official_context_available_api_payload_pending",
+    "official_context_url": "https://www.esdm.go.id/id/media-center/arsip-berita/longsor-terjang-desa-pasirlangu-badan-geologi-ingatkan-ancaman-longsor-susulan",
+    "official_context_note": "Badan Geologi/PVMBG mendokumentasikan gerakan tanah Pasirlangu dan menyebut lokasi masuk Zona Kerentanan Gerakan Tanah Menengah.",
+    "instruction": "Tambahkan payload historis asli dari endpoint MAGMA bila arsip API dapat diverifikasi. Jangan membuat payload MAGMA sintetis atau mengubah data terkini menjadi tanggal historis.",
+    "display_label": "Data MAGMA historis — bukan kondisi real-time"
+  },
+  "demo_report": {
+    "is_simulation": true,
+    "display_label": "Laporan simulasi untuk demonstrasi alur — bukan laporan lapangan aktif"
+  }
+}
