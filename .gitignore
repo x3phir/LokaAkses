@@ -20,3 +20,21 @@ data/*.json
 /landing-page-reference.png
 /pagecast-demo-dampak-prioritas.mp4
 /*.mp3
+
+# Working notes and unused root reference images; kept locally, excluded from Git.
+/demo-script.md
+/implementation-plan.md
+/new-features.md
+/referensi-1.webp
+/referensi-2.jpg
+
+# Product planning and submission documents; repository is for technical files.
+/01-PRD.md
+/02-TRD.md
+/03-ERD.md
+/04-UserFlow.md
+/05-Wireframe.md
+/docs/DEMO-REPLAY-SADANG-MEKAR.md
+/docs/DEMO-TITIK-TEMU.md
+/docs/E2E-FLOW-TEST-REPORT.md
+/docs/GUIDEBOOK-COMPLIANCE.md
